@@ -1,5 +1,7 @@
 # Mechatronics Line Follower Robot
 
+> **Academic Integrity Notice:** This is university coursework (Mechatronics Engineering, Curtin University). Do not copy or submit any part of it. You may view it and reference it with proper attribution to Yasiru Fernando.
+
 This repository contains the complete Arduino source code and desktop GUI for an advanced line-following robot, developed as part of the Mechatronics Engineering program at Curtin University.
 
 The project's core technical feature is its custom-designed PCB that integrates an Arduino Nano with a unique **hardware-based PWM generation system**. Instead of relying on software PWM, this design uses DACs, 555 Timers, and Comparators to generate a stable, high-frequency motor control signal. The control logic is a state-driven, non-blocking "Bang-Bang" algorithm with sensor smoothing for a responsive and stable drive.
